@@ -43,4 +43,4 @@ Setup: push to GitHub, then Settings → Pages → Source: **GitHub Actions**.
 
 Details (pipeline, fail-and-fix demo, infrastructure assumptions, monitoring signals): [docs/CI-CD.md](docs/CI-CD.md).
 
-![CI](https://github.com/YOUR-USERNAME/YOUR-REPO/actions/workflows/ci.yml/badge.svg) _(replace the username and repo name in the badge link)_
+[CI](https://github.com/YOUR-USERNAME/YOUR-REPO/actions/workflows/ci.yml/badge.svg) 
